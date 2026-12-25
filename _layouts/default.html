@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title | escape }} | {{ site.title }}{% endif %}</title>
 <style>
 body { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem; background: #fff; color: #111;
   font: 1rem/1.9 "Hiragino Sans", "Yu Gothic Medium", "Yu Gothic", "Noto Sans JP", sans-serif; overflow-wrap: anywhere; }
